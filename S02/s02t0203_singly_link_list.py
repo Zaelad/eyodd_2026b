@@ -1,5 +1,5 @@
 # Importando class Node
-from s02t0201_Linked_list import Node
+from s02t0201_linkend_list import Node
 
 # Creando la clase de una lista enlazada
 class SinglyLinkedList:
@@ -9,6 +9,12 @@ class SinglyLinkedList:
         self.tail = None
         self.size = 0
 
+    # Busqueda de datos en la lista
+    def search(self, data):
+        for value in self .head.iter():
+            if value.lower() == data.lower():
+             return value
+        return None      
     # Metodo de insercion de Nodo en la lista
     def append(self, data):
         # Creo el nodo
@@ -93,6 +99,15 @@ def main():
 
     my_list.append_at_location("salt", 2)
     my_list.print_list()
+
+    # probando la funcion de busqueda
+    data_to_search = ["salt","pepper","Sugar"]
+    for data in data_to_search:
+        foud_value = my_list.search(data)
+        if foud_value:
+            print(f"se encontro la lista: {foud_value}")
+        else:
+            print(f"elemento no encontrado: {data}")
 
 # Evaluo el valor de __name__
 if __name__ == "__main__":
